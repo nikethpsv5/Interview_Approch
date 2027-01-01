@@ -1,0 +1,52 @@
+"We give you a new SoC validation board. How will you start testing it?"
+
+Use this approach.
+
+Step 1: Understand the hardware
+
+I would first review:
+
+SoC block diagram
+Board schematic
+Processor architecture
+Power requirements
+Clock and reset architecture
+Memory interfaces
+Available debugging connections
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Step 2: Perform basic board bring-up
+
+I would verify:
+
+Correct power supply
+Expected power rails
+Clock availability
+Reset behavior
+Debugger connectivity
+Boot activity
+UART console output
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Step 3: Validate basic functionality
+
+After successful bring-up:
+
+CPU execution
+Memory access
+GPIO
+UART
+I2C/SPI
+Interrupts
+Power management
+
+For larger SoCs, I would add relevant features such as PCIe,
+USB, graphics, and memory-controller validation.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Step 4: Investigate failures
+
+For every failure:
+
+Reproduce → Collect logs → Inspect registers → Isolate subsystem → Identify cause → Retest
+
+This is the practical debugging mindset to demonstrate.
+
+For physical measurements, I would use suitable lab instruments and approved test points.
